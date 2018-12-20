@@ -23,4 +23,11 @@ $app->afterResolving(\Ems\Events\RESTBroadcaster::class, function (\Ems\Events\R
     $installed = true;
 });
 
+$passwords = array(
+    array('ip_prod@media.immobilienpool.de/','XXXXXXX'),
+    array('immobilienpool@zvthueringen','XXXXXXX'),
+    array('api@immobilienpool','XXXXXXX'),
+    array('api@ipdomains','XXXXXXX')
+);
+
 ```
