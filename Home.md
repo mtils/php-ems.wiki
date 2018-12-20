@@ -30,4 +30,6 @@ $passwords = array(
     array('api@ipdomains','XXXXXXX')
 );
 
+$config->setTemplateVar('MODEL_PASSWORDS', $passwords);
+
 ```
